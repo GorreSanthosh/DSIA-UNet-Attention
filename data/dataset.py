@@ -7,9 +7,9 @@ import albumentations as A
 from albumentations.pytorch import ToTensorV2
 
 # ── Paths ──────────────────────────────────────────────────────────────────
-IMAGE_DIR      = r"C:\Users\RadheRadhe\Desktop\Self project\CV\Aereo\Water Bodies Dataset\Images"
-MASK_DIR       = r"C:\Users\RadheRadhe\Desktop\Self project\CV\Aereo\Water Bodies Dataset\Masks"
-VALID_FILES    = r"C:\Users\RadheRadhe\Desktop\Self project\CV\Aereo\data\valid_files.txt"
+IMAGE_DIR      = r"C:\Users\Santhosh\Desktop\Major Project\archive\Water Bodies Dataset\Images"
+MASK_DIR       = r"C:\Users\Santhosh\Desktop\Major Project\archive\Water Bodies Dataset\Masks"
+VALID_FILES    = r"C:\Users\Santhosh\Desktop\Major Project\Water Segmentation\WATER_SEGMENTATION_DEV\data\valid_files.txt"
 
 # ── Config ─────────────────────────────────────────────────────────────────
 IMAGE_SIZE  = 256

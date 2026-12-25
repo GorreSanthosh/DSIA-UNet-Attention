@@ -37,17 +37,17 @@ scheduler:
 
 # ── Paths (Local) ─────────────────────────────
 paths:
-  image_dir: "C:\\Users\\RadheRadhe\\Desktop\\Self project\\CV\\Aereo\\Water Bodies Dataset\\Images"
-  mask_dir: "C:\\Users\\RadheRadhe\\Desktop\\Self project\\CV\\Aereo\\Water Bodies Dataset\\Masks"
-  valid_files: "C:\\Users\\RadheRadhe\\Desktop\\Self project\\CV\\Aereo\\data\\valid_files.txt"
-  checkpoint_dir: "C:\\Users\\RadheRadhe\\Desktop\\Self project\\CV\\Aereo\\outputs\\checkpoints"
+  image_dir: "C:/Users/Santhosh/Desktop/Major Project/archive/Water Bodies Dataset/Images"
+  mask_dir: "C:/Users/Santhosh/Desktop/Major Project/archive/Water Bodies Dataset/Masks"
+  valid_files: "C:/Users/Santhosh/Desktop/Major Project/Water Segmentation/WATER_SEGMENTATION_DEV/data/valid_files.txt"
+  checkpoint_dir: "C:/Users/Santhosh/Desktop/Major Project/Water Segmentation/WATER_SEGMENTATION_DEV/outputs/checkpoints"
 
 # ── Checkpoint / Resume ───────────────────────
 checkpoint:
   save_best: true             # save best_model.pth when val IoU improves
   save_last: true             # save last_checkpoint.pth every epoch
   resume: false               # set true to resume from last_checkpoint.pth
-  resume_path: "C:\\Users\\RadheRadhe\\Desktop\\Self project\\CV\\Aereo\\outputs\\checkpoints\\last_checkpoint.pth"
+  resume_path: "C:/Users/Santhosh/Desktop/Major Project/Water Segmentation/WATER_SEGMENTATION_DEV/outputs/checkpoints/last_checkpoint.pth"
 
 # ── W&B ───────────────────────────────────────
 wandb:
@@ -58,7 +58,7 @@ wandb:
 
 # ── Debug Mode (local CPU testing) ────────────
 debug:
-  enabled: false              # set true for local error checking
+  enabled: true              # set true for local error checking
   max_samples: 50             # only load 50 images
   epochs: 2
   batch_size: 2
